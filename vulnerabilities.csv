@@ -1,0 +1,4 @@
+cve_id,package_name,package_ecosystem,current_version,vulnerable_range,fixed_version,repository,manifest_path,severity,created_at,summary
+CVE-2021-33503,urllib3,pip,1.26.5,"< 1.26.5",1.26.5,Backline-playground/backline-uv-candidate,pyproject.toml,high,2021-06-29T00:00:00Z,urllib3 ReDoS (Regular Expression Denial of Service) via URL authority parsing
+CVE-2023-43804,urllib3,pip,1.26.5,">= 1.26.0, < 1.26.17",1.26.17,Backline-playground/backline-uv-candidate,pyproject.toml,high,2023-10-04T00:00:00Z,urllib3 Cookie header leakage on cross-origin redirects
+CVE-2023-45803,urllib3,pip,1.26.5,">= 1.26.0, < 1.26.18",1.26.18,Backline-playground/backline-uv-candidate,pyproject.toml,medium,2023-10-17T00:00:00Z,urllib3 Request body not stripped after redirect from 303 status
